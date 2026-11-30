@@ -5,12 +5,15 @@ on:
   schedule:
     - cron: "0 */1 * * *"
 
+permissions:
+  contents: write
+
 jobs:
   markscribe:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@v7
 
       - uses: muesli/readme-scribe@master
         env:
@@ -19,12 +22,10 @@ jobs:
           template: "templates/README.md.tpl"
           writeTo: "README.md"
 
-      - uses: stefanzweifel/git-auto-commit-action@v4
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          commit_message: Update generated README 👍
+          commit_message: Update generated README
           branch: main
-          commit_user_name: readme-scribe 🤖
-          commit_user_email: actions@github.com
-          commit_author: readme-scribe 🤖 <actions@github.com>
+          commit_user_name: Pyrrah
+          commit_user_email: 854407+Pyrrah@users.noreply.github.com
+          commit_author: Pyrrah <854407+Pyrrah@users.noreply.github.com>
