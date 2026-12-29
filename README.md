@@ -5,10 +5,10 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Pyrrah/date-widget](https://github.com/Pyrrah/date-widget) - Staffbase widget to display a page&#39;s publication and update dates (5 days ago)
-- [KleeGroup/StaffBase](https://github.com/KleeGroup/StaffBase) - Widgets Staffbase powered by Klee Group (5 days ago)
-- [Pyrrah/GravatarBundle](https://github.com/Pyrrah/GravatarBundle) - Pyrrah Gravatar Bundle for Symfony 6.4 to 8.x (2 months ago)
-- [Pyrrah/Twemoji](https://github.com/Pyrrah/Twemoji) - The better way to use Twemoji with Symfony. Based on latest Unicode version. (2 months ago)
+- [Pyrrah/date-widget](https://github.com/Pyrrah/date-widget) - Staffbase widget to display a page&#39;s publication and update dates (6 days ago)
+- [KleeGroup/StaffBase](https://github.com/KleeGroup/StaffBase) - Widgets Staffbase powered by Klee Group (6 days ago)
+- [Pyrrah/GravatarBundle](https://github.com/Pyrrah/GravatarBundle) - Pyrrah Gravatar Bundle for Symfony 6.4 to 8.x (3 months ago)
+- [Pyrrah/Twemoji](https://github.com/Pyrrah/Twemoji) - The better way to use Twemoji with Symfony. Based on latest Unicode version. (3 months ago)
 
 #### 🌱 My latest projects
 
@@ -22,7 +22,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [Pyrrah/Twemoji](https://github.com/Pyrrah/Twemoji) ([v1.2.0](https://github.com/Pyrrah/Twemoji/releases/tag/v1.2.0), 2 months ago) - The better way to use Twemoji with Symfony. Based on latest Unicode version.
+- [Pyrrah/Twemoji](https://github.com/Pyrrah/Twemoji) ([v1.2.0](https://github.com/Pyrrah/Twemoji/releases/tag/v1.2.0), 3 months ago) - The better way to use Twemoji with Symfony. Based on latest Unicode version.
 - [Pyrrah/GravatarBundle](https://github.com/Pyrrah/GravatarBundle) ([v1.6.0](https://github.com/Pyrrah/GravatarBundle/releases/tag/v1.6.0), 5 months ago) - Pyrrah Gravatar Bundle for Symfony 6.4 to 8.x
 
 
